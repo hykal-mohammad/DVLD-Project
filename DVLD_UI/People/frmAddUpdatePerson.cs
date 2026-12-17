@@ -283,7 +283,7 @@ namespace DVLD_UI.People
             TextBox Temp = ((TextBox)sender);
             if (string.IsNullOrEmpty(Temp.Text.Trim()))
             {
-                e.Cancel = true;
+                //e.Cancel = true;
                 errorProvider1.SetError(Temp, "This field is required!");
             }
             else
@@ -373,6 +373,11 @@ namespace DVLD_UI.People
                 errorProvider1.SetError(cbCountry, null);
 
             }
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }
