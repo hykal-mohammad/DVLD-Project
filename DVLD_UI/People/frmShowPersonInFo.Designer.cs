@@ -38,6 +38,7 @@
             this.ctrNewPersonCard1.Name = "ctrNewPersonCard1";
             this.ctrNewPersonCard1.Size = new System.Drawing.Size(836, 310);
             this.ctrNewPersonCard1.TabIndex = 0;
+            this.ctrNewPersonCard1.Load += new System.EventHandler(this.ctrNewPersonCard1_Load);
             // 
             // btnClose
             // 

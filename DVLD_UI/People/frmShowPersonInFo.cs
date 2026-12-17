@@ -23,5 +23,10 @@ namespace DVLD_UI.People
         {
             this.Close();
         }
+
+        private void ctrNewPersonCard1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
