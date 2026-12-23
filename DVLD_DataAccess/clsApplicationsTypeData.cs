@@ -44,7 +44,7 @@ namespace ApplicationTypes_DataAccess
             return IsFound;
         }
 
-        public static int GetApplicatinTypePrice(int ApplicationTypeID)
+        public static int GetApplicationTypePrice(int ApplicationTypeID)
         {
             int ApplicationFees = -1;
             using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
@@ -61,7 +61,10 @@ namespace ApplicationTypes_DataAccess
                     {
                         if (reader.Read())
                         {
-                            ApplicationFees = (int)reader["ApplicationFees"];
+                            if (int.TryParse(reader["ApplicationFees"]?.ToString(), out int num))
+                            {
+                                ApplicationFees = num;                                
+                            }
 
                             reader.Close();
                         }
