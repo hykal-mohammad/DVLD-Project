@@ -63,7 +63,7 @@ namespace ApplicationTypes_Business
 
         public static int GetApplicatinTypePrice(int TypeID)
         {
-            return clsApplicationsTypeData.GetApplicatinTypePrice(TypeID);
+            return clsApplicationsTypeData.GetApplicationTypePrice(TypeID);
         }
 
         public bool Save()
